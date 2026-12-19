@@ -1,5 +1,7 @@
 # KRISTEL FLORES · Digital Content & Strategy Portfolio
 
+Sitio en vivo: https://alessakristelfloresramos-sys.github.io/portafolio/
+
 Sitio del portafolio de **KRISTEL FLORES**: contenido digital, edición de video y estrategia. Los textos, métricas, fechas y archivos salen de `src/data/manifest.json`.
 
 ## Desarrollo
