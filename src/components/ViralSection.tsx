@@ -101,7 +101,7 @@ export function ViralSection() {
 
         <Reveal className="mt-6">
           <div className="rounded-[28px] border border-white/10 bg-white/5 p-4 sm:p-5">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-sand">También documentado</p>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-sand">También en este periodo</p>
             <ul className="mt-3 grid gap-3 lg:grid-cols-3">
               {triste ? (
               <li className="text-sm leading-relaxed">

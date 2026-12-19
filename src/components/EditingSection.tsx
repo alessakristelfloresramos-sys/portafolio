@@ -104,7 +104,7 @@ export function EditingSection() {
             <h3 className="text-2xl font-semibold tracking-tight">
               Producción integral · <span className="font-serif italic">Fortius & Víncula</span>
             </h3>
-            <p className="max-w-md text-sm text-muted">Guion, grabación y edición de Kristel. Las métricas aparecen solo cuando la captura oficial las trae.</p>
+            <p className="max-w-md text-sm text-muted">Guion, grabación y edición de Kristel.</p>
           </div>
         </Reveal>
 

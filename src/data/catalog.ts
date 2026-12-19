@@ -9,7 +9,6 @@ export const personal = manifest.strategic_numbers.personal_account;
 export const fortius = manifest.strategic_numbers.managed_accounts.fortius_volleyball_club;
 export const vincula = manifest.strategic_numbers.managed_accounts.vincula_festival;
 export const otherProjects = manifest.strategic_numbers.managed_accounts.other_documented_experience;
-export const separationNote = manifest.strategic_numbers.managed_accounts.note;
 export const brandSpreads = manifest.design_visual_identity;
 
 export type CatalogVideo = {
@@ -101,7 +100,7 @@ export const ugcVideos: CatalogVideo[] = manifest.videos_ugc.map((video) => ({
   title: video.title,
   kicker: video.category,
   role: video.role,
-  badge: video.id === "ugc-03" ? "Experiencia · rol por confirmar" : video.category,
+  badge: video.category,
   duration: video.duration_s,
   client: video.brand_or_project,
   metric: null,

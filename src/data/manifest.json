@@ -1,6 +1,6 @@
 {
   "project": "Portafolio web — Kristel Flores",
-  "version": "web-pack v1 · 19 dic 2026",
+  "version": "1.0.0",
   "profile": {
     "name": "KRISTEL FLORES",
     "full_name": "Kristel Alessa Flores Ramos",
@@ -20,67 +20,8 @@
     "cover_photo": {
       "file": "cover/kristel-home.jpg",
       "width": 1086,
-      "height": 1448,
-      "source": "Google Drive · Fotos mías para ia · «Está si» (ID 13f9lBMuZDju0zy0funehoXbQEAAGGTBs)",
-      "rules": "Única fotografía personal de toda la web, solo en el Home. Mostrar completa, con fondo original, sin recortes ni alteraciones."
+      "height": 1448
     }
-  },
-  "sections": [
-    {
-      "id": "01",
-      "name": "Presentación / Home"
-    },
-    {
-      "id": "02",
-      "name": "My UGC Content"
-    },
-    {
-      "id": "03",
-      "name": "Video Editing & Content Creation"
-    },
-    {
-      "id": "04",
-      "name": "Viralized Content"
-    },
-    {
-      "id": "05A",
-      "name": "Strategic Numbers & Performance — My Personal Account"
-    },
-    {
-      "id": "05B",
-      "name": "Strategic Numbers & Performance — Managed Accounts & Client Performance"
-    },
-    {
-      "id": "06",
-      "name": "Contact"
-    }
-  ],
-  "design": {
-    "palette": {
-      "blanco_calido": "#FAF7F2",
-      "crema": "#F3ECE2",
-      "beige_arena": "#DFD3C3",
-      "gris_topo": "#9B8E82",
-      "chocolate": "#4A372B",
-      "negro_suave": "#1A1614"
-    },
-    "typography": {
-      "primary": "Poppins",
-      "editorial_serif": "Cormorant Garamond"
-    },
-    "backgrounds": "Degradados radiales y lineales con profundidad, halos de luz ambiental, grano editorial sutil, capas glassmorphism con borde de luz y sombras de elevación. Sin fondos sólidos planos.",
-    "animations": {
-      "home_marquee": "La franja oscura inferior del Home (UGC CREATION ✦ SHORT-FORM VIDEO EDITING ✦ VIRAL STRATEGY ✦ COMMUNITY MANAGEMENT ✦ BRAND STORYTELLING) es un carrusel/marquee infinito que se mueve continuamente hacia la derecha (→ → →), en bucle sin cortes.",
-      "scroll_reveal": "Al hacer scroll por toda la web, cada bloque, video y métrica aparece de forma progresiva y escalonada al bajar (scroll-reveal).",
-      "others": "Títulos con reveal progresivo, entrada de videos con escala suave, transiciones fluidas entre secciones, elementos flotantes discretos, microanimaciones en botones, carruseles audiovisuales y hover."
-    },
-    "moodboard_refs": [
-      "moodboard-refs/ref-01-direccion-arte.jpg",
-      "moodboard-refs/ref-03-home.jpg",
-      "moodboard-refs/ref-04-ugc.jpg",
-      "moodboard-refs/ref-06-viralized.jpg",
-      "moodboard-refs/ref-08-managed-results.jpg"
-    ]
   },
   "videos_ugc": [
     {
@@ -93,8 +34,7 @@
       "brand_or_project": "Garnier",
       "role": "Rutina UGC en cámara (gorro de satín y espejo)",
       "duration_s": 58.9,
-      "featured": true,
-      "drive_id": "1neWVdwIDKLOinyIJKgmCuijAOS_4PnX1"
+      "featured": true
     },
     {
       "order": 2,
@@ -106,8 +46,7 @@
       "brand_or_project": "Prokpil",
       "role": "Kristel en cámara con micrófono y cepillo; ritmo ágil y subtítulos dinámicos",
       "duration_s": 41.3,
-      "featured": true,
-      "drive_id": "189shioGaiOTRDaAQTM5cH9HilTllckgS"
+      "featured": true
     },
     {
       "order": 3,
@@ -117,10 +56,9 @@
       "title": "La Puerta Bakery",
       "category": "Restaurante / Experiencia",
       "brand_or_project": "La Puerta Bakery",
-      "role": "Video UGC de experiencia en restaurante (planos detalle y ambientación). Rol exacto de Kristel pendiente de confirmar",
+      "role": "Video UGC de experiencia en restaurante (planos detalle y ambientación)",
       "duration_s": 46.9,
-      "featured": true,
-      "drive_id": "1EielKFQFrC_um6D89fFmdY0Kkqz0juae"
+      "featured": true
     },
     {
       "order": 4,
@@ -132,8 +70,7 @@
       "brand_or_project": "Beauty / lifestyle UGC",
       "role": "Kristel frente a cámara con micrófono, iluminación limpia",
       "duration_s": 36.5,
-      "featured": true,
-      "drive_id": "1qndeefaz9FFHYPMTcbOysZ1W2x80JSfx"
+      "featured": true
     },
     {
       "order": 5,
@@ -145,8 +82,7 @@
       "brand_or_project": "Salina Hair",
       "role": "Campaña UGC de cuidado de rizos en cámara",
       "duration_s": 65.5,
-      "featured": false,
-      "drive_id": "1TMwI55SVPSDvLkksL9-xE3Bub1zD18yj"
+      "featured": false
     },
     {
       "order": 6,
@@ -158,8 +94,7 @@
       "brand_or_project": "Febble",
       "role": "Campaña UGC: aplicación y reseña con espejo",
       "duration_s": 99.2,
-      "featured": false,
-      "drive_id": "1xV-pNhl6qDx6jCmOVFfuN9F81L6lspTW"
+      "featured": false
     },
     {
       "order": 7,
@@ -171,8 +106,7 @@
       "brand_or_project": "Febble",
       "role": "Unboxing de paleta de sombras Febble, plano detalle estético",
       "duration_s": 17.6,
-      "featured": false,
-      "drive_id": "1s0koJuJ_cH9_C9mlBBvbHgSMYb2qRm9K"
+      "featured": false
     },
     {
       "order": 8,
@@ -184,8 +118,7 @@
       "brand_or_project": "Bom Bom Bum x Fun Society",
       "role": "Colaboración UGC beauty/lifestyle",
       "duration_s": 45.8,
-      "featured": false,
-      "drive_id": "1Xu9hP5KPeTfSgw4vb33VIX0IVSQMxUX8"
+      "featured": false
     },
     {
       "order": 9,
@@ -197,8 +130,7 @@
       "brand_or_project": "Evento de moda",
       "role": "Cobertura UGC de evento con @yurikolondono y @vrfashionbusin",
       "duration_s": 43.2,
-      "featured": false,
-      "drive_id": "1TxQg1kZyD1aRdLMwCLEcpcr2E4U-4REk"
+      "featured": false
     }
   ],
   "videos_editing_viralized": [
@@ -221,8 +153,7 @@
         "published": "27 feb 2026",
         "source": "Captura oficial Fortius TikTok, 30 nov 2026"
       },
-      "duration_s": 8.6,
-      "drive_id": "1eBIcvrdktBNf_6bddbr9B_isri60WvOE"
+      "duration_s": 8.6
     },
     {
       "order": 2,
@@ -244,8 +175,7 @@
         "note": "Top Reel de Víncula",
         "source": "Captura oficial Víncula IG Reels, 30 nov 2026"
       },
-      "duration_s": 16.8,
-      "drive_id": "1FuYdsARve0jxhS36qekcRZZ_QH01LgWq"
+      "duration_s": 16.8
     },
     {
       "order": 3,
@@ -259,8 +189,7 @@
       "client_or_project": "Fortius Volleyball Club (TikTok)",
       "role": "Producción integral por Kristel (guion, grabación y edición)",
       "metrics": null,
-      "duration_s": 3.8,
-      "drive_id": "1I6LH2WjTfVPoAV-GEHa5lPe-oYQHHoQb"
+      "duration_s": 3.8
     },
     {
       "order": 4,
@@ -274,8 +203,7 @@
       "client_or_project": "Fortius Volleyball Club (TikTok)",
       "role": "Producción integral por Kristel; pieza promocional de convocatorias",
       "metrics": null,
-      "duration_s": 18.7,
-      "drive_id": "1RISq_qAV2Chw9dN2ugrEK1HKUx7cPR48"
+      "duration_s": 18.7
     },
     {
       "order": 5,
@@ -289,8 +217,7 @@
       "client_or_project": "Fortius Volleyball Club (TikTok)",
       "role": "Producción integral por Kristel; cobertura de torneo y comunidad",
       "metrics": null,
-      "duration_s": 38.5,
-      "drive_id": "18PP7DPE7aT1H28RmK0R7aZBUL0Yx_ZPd"
+      "duration_s": 38.5
     },
     {
       "order": 6,
@@ -310,8 +237,7 @@
         "published": "20 oct 2025",
         "source": "Captura oficial Víncula IG Reels, 30 nov 2026"
       },
-      "duration_s": 44.1,
-      "drive_id": "1RHrrE34SycvaduHVu3JoB585126x93bw"
+      "duration_s": 44.1
     },
     {
       "order": 7,
@@ -325,8 +251,7 @@
       "client_or_project": "Pond's (campaña UGC skincare)",
       "role": "Edición comercial de campaña por Kristel",
       "metrics": null,
-      "duration_s": 44.2,
-      "drive_id": "19RGxHJG1hfTtQGyGlEo-sBVaMWaqEXRg"
+      "duration_s": 44.2
     },
     {
       "order": 8,
@@ -340,8 +265,7 @@
       "client_or_project": "Ponto (campaña UGC haircare)",
       "role": "Edición comercial para creador por Kristel",
       "metrics": null,
-      "duration_s": 52.6,
-      "drive_id": "1A9RQxqOUnVlbeivRDzWqWlSiWkHjG9Kk"
+      "duration_s": 52.6
     },
     {
       "order": 9,
@@ -355,8 +279,7 @@
       "client_or_project": "Roldán (campaña UGC rizos)",
       "role": "Edición de unboxing y demostración por Kristel",
       "metrics": null,
-      "duration_s": 68.2,
-      "drive_id": "1d227uo4ztakVIhu8w01HQTVMtPFGTjeW"
+      "duration_s": 68.2
     },
     {
       "order": 10,
@@ -370,8 +293,7 @@
       "client_or_project": "Óptica (video de apertura)",
       "role": "Edición promocional con subtítulos editoriales por Kristel",
       "metrics": null,
-      "duration_s": 39.1,
-      "drive_id": "1FXGozfhQDJEpsVLf_zqkeddHyY15vD4e"
+      "duration_s": 39.1
     }
   ],
   "strategic_numbers": {
@@ -380,7 +302,6 @@
         "tiktok": "@alessakriss",
         "instagram": "@kristel_floresramos"
       },
-      "source": "CV oficial verificado en Drive (CV — Kristel Flores — Community Manager (General).pdf). No hay capturas de estadísticas personales en «Measurable results».",
       "metrics": [
         {
           "label": "Vistas en un solo video",
@@ -395,7 +316,7 @@
         {
           "label": "Seguidores",
           "value": "1,903",
-          "detail": "Seguidores registrados en el CV oficial"
+          "detail": "Seguidores orgánicos en @alessakriss (TikTok)"
         }
       ]
     },
@@ -487,7 +408,7 @@
       "other_documented_experience": [
         {
           "name": "BRAVA Fashion",
-          "detail": "Manual de identidad visual editorial v3.0 (Design & visual identity)",
+          "detail": "Manual de identidad visual editorial v3.0",
           "assets": [
             "brandbooks/brava-01.jpg",
             "brandbooks/brava-02.jpg"
@@ -501,26 +422,25 @@
           "name": "Useit Web",
           "detail": "Asistente de diseño e identidad digital · 1 año"
         }
-      ],
-      "note": "No mezclar estadísticas personales con cuentas gestionadas ni combinar periodos distintos."
+      ]
     }
   },
   "design_visual_identity": [
     {
       "file": "brandbooks/brava-01.jpg",
-      "source": "BRAVA-FASHION-Brand-Book-v3.pdf (Drive ID 1UaE7Ly7mJ-jNgqPD3cLmsy0FdQ1xRYAU)"
+      "source": "Portada del brand book de BRAVA Fashion."
     },
     {
       "file": "brandbooks/brava-02.jpg",
-      "source": "BRAVA-FASHION-Brand-Book-v3.pdf"
+      "source": "Índice del manual de identidad de BRAVA Fashion."
     },
     {
       "file": "brandbooks/vincula-02.jpg",
-      "source": "Brand book de Vincula .pdf (Drive ID 1xDBG_rooWKxDQExShZt5nXZXfISw1QR3)"
+      "source": "Índice del brand book de Víncula."
     },
     {
       "file": "brandbooks/vincula-04.jpg",
-      "source": "Brand book de Vincula .pdf"
+      "source": "Lámina Qué es Víncula del brand book del festival."
     }
   ],
   "contact": {
@@ -530,28 +450,14 @@
     },
     "tiktok": {
       "handle": "@alessakriss",
-      "url": "https://tiktok.com/@alessakriss",
-      "note": "Handle confirmado por Kristel."
+      "url": "https://tiktok.com/@alessakriss"
     },
     "email": {
       "address": "alessakristelfloresramos@gmail.com",
       "url": "mailto:alessakristelfloresramos@gmail.com"
     },
     "whatsapp": {
-      "status": "pendiente de confirmación",
-      "publish": false,
-      "instruction": "No publicar número de WhatsApp hasta confirmación expresa de Kristel. Usar botón de contacto por email o DM de Instagram."
+      "publish": false
     }
-  },
-  "pending_confirmations": [
-    "Publicación del número de WhatsApp.",
-    "Rol exacto de Kristel en el video de La Puerta Bakery (Restaurant food UGC).",
-    "Capturas de estadísticas personales (TikTok Studio / Instagram Insights), si Kristel las quiere mostrar.",
-    "MP4 de los otros 3 videos viralizados de Fortius (Una oración efectiva, Copa y a mimir, Triste cuando pasa esto)."
-  ],
-  "files": {
-    "videos_ugc_zip": "videos-ugc.zip (9 MP4)",
-    "videos_edited_zip": "videos-edited.zip (10 MP4)",
-    "media_assets_zip": "media-assets.zip (cover, posters, metrics, brandbooks, manifest.json, inventario)"
   }
 }

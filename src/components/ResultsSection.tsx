@@ -7,7 +7,6 @@ import {
   fortius,
   otherProjects,
   personal,
-  separationNote,
   videoByFile,
   vincula,
 } from "../data/catalog.ts";
@@ -62,7 +61,7 @@ export function ResultsSection() {
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <SectionIntro index="04" eyebrow="Strategic Numbers & Results" title="Strategic" italic="Numbers">
-            {separationNote} Cada bloque conserva su periodo, su plataforma y su fuente.
+            Cada bloque conserva su periodo y su plataforma.
           </SectionIntro>
         </Reveal>
 
@@ -89,7 +88,7 @@ export function ResultsSection() {
               </article>
             ))}
           </div>
-          <p className="mt-5 text-xs leading-relaxed text-muted">{personal.source}</p>
+          {personal.source ? <p className="mt-5 text-xs leading-relaxed text-muted">{personal.source}</p> : null}
         </div>
 
         <div id="fortius" data-anchor className="mt-8 rounded-[32px] bg-[radial-gradient(700px_280px_at_90%_0%,rgba(156,138,121,0.28),transparent_50%),linear-gradient(165deg,#3a281e,#1e1612)] p-5 text-ivory shadow-[0_30px_70px_rgba(30,22,18,0.16)] sm:p-8">
@@ -226,12 +225,12 @@ export function ResultsSection() {
 
         <div id="identidad" data-anchor className="mt-14">
           <Reveal>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">Design & visual identity</p>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">Identidad visual</p>
             <h3 className="mt-2 max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">
               Identidad visual <span className="font-serif italic">en contexto</span>
             </h3>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
-              Láminas de los manuales de marca. No son una galería suelta: acompañan el trabajo de identidad documentado. La única fotografía personal del sitio sigue siendo la del Home.
+              Láminas de los manuales de marca de BRAVA Fashion y Víncula.
             </p>
           </Reveal>
 
@@ -279,7 +278,7 @@ export function ResultsSection() {
           <div className="mt-10 grid gap-3 md:grid-cols-2">
             {documented.map((project) => (
               <article key={project.name} className="rounded-[24px] border border-sand/70 bg-white/45 px-5 py-5">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-taupe">Otros proyectos documentados</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-taupe">Otros proyectos</p>
                 <h4 className="mt-2 text-xl font-semibold">{project.name}</h4>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{project.detail}</p>
               </article>

@@ -79,9 +79,6 @@ export function ContactSection() {
                 );
               })}
             </div>
-            {contact.whatsapp.publish ? null : (
-              <p className="mt-6 text-sm text-sand">WhatsApp: pendiente de confirmación.</p>
-            )}
           </div>
         </Reveal>
       </div>

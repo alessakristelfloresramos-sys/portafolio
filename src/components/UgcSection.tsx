@@ -56,7 +56,7 @@ export function UgcSection() {
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <SectionIntro index="02" eyebrow="My UGC Content" title="My UGC" italic="Content">
-            Nueve videos reales, listos para reproducirse aquí. Cero stock. Los cuatro destacados conservan el orden aprobado y el carrusel reúne el catálogo completo.
+            Nueve videos reales, listos para reproducirse aquí. Los destacados abren la sección y el carrusel reúne el catálogo completo.
           </SectionIntro>
         </Reveal>
 

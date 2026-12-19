@@ -19,7 +19,6 @@ export type UgcVideo = {
   role: string;
   duration_s: number;
   featured: boolean;
-  drive_id: string;
 };
 
 export type EditedVideo = {
@@ -33,7 +32,6 @@ export type EditedVideo = {
   role: string;
   metrics: VideoMetrics | null;
   duration_s: number;
-  drive_id: string;
 };
 
 export type MetricCard = {
@@ -77,14 +75,12 @@ export type Manifest = {
       file: string;
       width: number;
       height: number;
-      source: string;
-      rules: string;
     };
   };
   strategic_numbers: {
     personal_account: {
       accounts: { tiktok: string; instagram: string };
-      source: string;
+      source?: string;
       metrics: MetricCard[];
     };
     managed_accounts: {
@@ -119,7 +115,6 @@ export type Manifest = {
         detail: string;
         assets?: string[];
       }>;
-      note: string;
     };
   };
   design_visual_identity: Array<{ file: string; source: string }>;
@@ -129,6 +124,6 @@ export type Manifest = {
     instagram: { handle: string; url: string };
     tiktok: { handle: string; url: string; note?: string };
     email: { address: string; url: string };
-    whatsapp: { status: string; publish: boolean; instruction: string };
+    whatsapp: { publish: boolean };
   };
 };
